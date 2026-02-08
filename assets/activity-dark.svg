@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="166" viewBox="0 0 520 166" role="img" aria-label="Development activity">
+<rect width="520" height="166" rx="10" fill="#161b22"/>
+<g font-family="Arial, sans-serif" font-size="14">
+<text x="20" y="32" fill="#e6edf3">Daytime</text>
+<text x="500" y="32" fill="#e6edf3" text-anchor="end">21.77%</text>
+<rect x="128" y="23" width="9" height="9" fill="#3fb950"/>
+<rect x="140" y="23" width="9" height="9" fill="#3fb950"/>
+<rect x="152" y="23" width="9" height="9" fill="#3fb950"/>
+<rect x="164" y="23" width="9" height="9" fill="#3fb950"/>
+<rect x="176" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="188" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="200" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="212" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="224" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="236" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="248" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="260" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="272" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="284" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="296" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="308" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="320" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="332" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="344" y="23" width="9" height="9" fill="#30363d"/>
+<rect x="356" y="23" width="9" height="9" fill="#30363d"/>
+<text x="20" y="64" fill="#e6edf3">Evening</text>
+<text x="500" y="64" fill="#e6edf3" text-anchor="end">44.74%</text>
+<rect x="128" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="140" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="152" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="164" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="176" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="188" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="200" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="212" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="224" y="55" width="9" height="9" fill="#3fb950"/>
+<rect x="236" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="248" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="260" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="272" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="284" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="296" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="308" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="320" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="332" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="344" y="55" width="9" height="9" fill="#30363d"/>
+<rect x="356" y="55" width="9" height="9" fill="#30363d"/>
+<text x="20" y="96" fill="#e6edf3">Night</text>
+<text x="500" y="96" fill="#e6edf3" text-anchor="end">33.49%</text>
+<rect x="128" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="140" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="152" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="164" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="176" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="188" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="200" y="87" width="9" height="9" fill="#3fb950"/>
+<rect x="212" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="224" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="236" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="248" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="260" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="272" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="284" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="296" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="308" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="320" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="332" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="344" y="87" width="9" height="9" fill="#30363d"/>
+<rect x="356" y="87" width="9" height="9" fill="#30363d"/>
+<path d="M20 114 H500" stroke="#30363d"/>
+<text x="20" y="140" fill="#e6edf3">Total</text>
+<text x="500" y="140" fill="#e6edf3" text-anchor="end">6,289 commits</text>
+</g></svg>

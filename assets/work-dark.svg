@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="548" viewBox="0 0 880 548" role="img" aria-label="Selected work">
+<g font-family="Arial, sans-serif">
+<g transform="translate(0 0)">
+<rect x="0.5" y="0.5" width="879" height="171" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="26" width="44" height="44" rx="12" fill="#3fb950" fill-opacity="0.10"/>
+<path d="M3 4.5h2l2.2 9.4a1.6 1.6 0 0 0 1.6 1.3h7.6a1.6 1.6 0 0 0 1.6-1.2L20 7.5H5.6" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9.5 19.2a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.5 19.2a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="46" font-size="16" font-weight="600" fill="#e6edf3">Rofraline</text>
+<text x="88" y="66" font-size="12" fill="#9198a1">Sports-field equipment &amp; line marking · e-commerce · Full-stack build</text>
+<text x="88" y="90" font-size="12.5" fill="#e6edf3">Replatformed a twenty-year-old WooCommerce shop to a modular monorepo, one reversible module at a time.</text>
+<text x="856" y="58" font-size="34" font-weight="600" fill="#9198a1" fill-opacity="0.30" text-anchor="end">01</text>
+<rect x="88" y="104" width="97" height="24" rx="12" fill="#16281b"/>
+<text x="100" y="120" font-size="11" fill="#3fb950">~1,500 SKUs</text>
+<rect x="193" y="104" width="116" height="24" rx="12" fill="#16281b"/>
+<text x="205" y="120" font-size="11" fill="#3fb950">6.1k customers</text>
+<rect x="317" y="104" width="103" height="24" rx="12" fill="#16281b"/>
+<text x="329" y="120" font-size="11" fill="#3fb950">22.3k orders</text>
+<text x="88" y="150" font-size="11" fill="#9198a1">TypeScript · Next.js · Node on Cloud Run · PostgreSQL · Mollie · Firebase</text>
+</g>
+<g transform="translate(0 188)">
+<rect x="0.5" y="0.5" width="879" height="171" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="26" width="44" height="44" rx="12" fill="#3fb950" fill-opacity="0.10"/>
+<path d="M2.5 6.5h10v9h-10z" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.5 9.5h3.5l3.5 3.3v2.7h-7z" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.5 18.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.5 18.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="46" font-size="16" font-weight="600" fill="#e6edf3">Terso Market</text>
+<text x="88" y="66" font-size="12" fill="#9198a1">B2B food wholesale (horeca) · Solo build: architecture, backend, three frontends</text>
+<text x="88" y="90" font-size="12.5" fill="#e6edf3">Replaced manual order and route planning with one validated, audited backend serving three live apps.</text>
+<text x="856" y="58" font-size="34" font-weight="600" fill="#9198a1" fill-opacity="0.30" text-anchor="end">02</text>
+<rect x="88" y="104" width="97" height="24" rx="12" fill="#16281b"/>
+<text x="100" y="120" font-size="11" fill="#3fb950">3 live apps</text>
+<rect x="193" y="104" width="149" height="24" rx="12" fill="#16281b"/>
+<text x="205" y="120" font-size="11" fill="#3fb950">~40 Cloud Functions</text>
+<rect x="350" y="104" width="215" height="24" rx="12" fill="#16281b"/>
+<text x="362" y="120" font-size="11" fill="#3fb950">5 delivery routes in NL/BE/DE</text>
+<text x="88" y="150" font-size="11" fill="#9198a1">React 19 · TypeScript · Firebase · Google Maps Platform</text>
+</g>
+<g transform="translate(0 376)">
+<rect x="0.5" y="0.5" width="879" height="171" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="26" width="44" height="44" rx="12" fill="#3fb950" fill-opacity="0.10"/>
+<path d="M6 3.5h7.5L18 8v12.5H6z" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.5 3.5V8H18" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 13h6" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 16.5h4.5" transform="translate(34 36)" fill="none" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="46" font-size="16" font-weight="600" fill="#e6edf3">Goedrecht Advocaten</text>
+<text x="88" y="66" font-size="12" fill="#9198a1">Legal services (SMB &amp; private clients) · Design &amp; build: architecture, content model, migration</text>
+<text x="88" y="90" font-size="12.5" fill="#e6edf3">Replaced a drifting WordPress site with one typed content layer that generates page, card, sitemap and JSON-LD.</text>
+<text x="856" y="58" font-size="34" font-weight="600" fill="#9198a1" fill-opacity="0.30" text-anchor="end">03</text>
+<rect x="88" y="104" width="156" height="24" rx="12" fill="#16281b"/>
+<text x="100" y="120" font-size="11" fill="#3fb950">19 prerendered pages</text>
+<rect x="252" y="104" width="90" height="24" rx="12" fill="#16281b"/>
+<text x="264" y="120" font-size="11" fill="#3fb950">8 articles</text>
+<rect x="350" y="104" width="149" height="24" rx="12" fill="#16281b"/>
+<text x="362" y="120" font-size="11" fill="#3fb950">16 legacy redirects</text>
+<text x="88" y="150" font-size="11" fill="#9198a1">Next.js 16 · React 19 · TypeScript · Tailwind v4 · Firebase Hosting</text>
+</g>
+</g></svg>
